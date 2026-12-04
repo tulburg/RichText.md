@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RichText.md demo</title>
+    <link rel="stylesheet" href="/richtext.css" />
+    <style>
+      :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+      body { margin: 0; padding: 32px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; background: Canvas; }
+      @media (max-width: 800px) { body { grid-template-columns: 1fr; padding: 16px; } }
+      h1 { grid-column: 1 / -1; margin: 0; font-size: 18px; font-weight: 600; }
+      .pane { border: 1px solid #8884; border-radius: 12px; padding: 16px 20px; min-height: 420px; }
+      #editor .rt-editor { min-height: 400px; }
+      pre { margin: 0; white-space: pre-wrap; font: 12px/18px ui-monospace, Menlo, monospace; opacity: 0.8; }
+      .bar { grid-column: 1 / -1; display: flex; gap: 8px; }
+      button { font: inherit; font-size: 13px; padding: 4px 12px; border-radius: 8px; border: 1px solid #8886; background: none; color: inherit; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <h1>RichText.md</h1>
+    <div class="bar"><button id="reset">Reset sample</button><button id="clear">Clear</button></div>
+    <div class="pane" id="editor"></div>
+    <div class="pane"><pre id="md"></pre></div>
+    <script type="module" src="/demo.js"></script>
+  </body>
+</html>
